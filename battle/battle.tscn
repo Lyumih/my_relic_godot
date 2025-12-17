@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://dm3ala712qn1i"]
+
+[ext_resource type="Script" uid="uid://b4b3si4ihnnce" path="res://battle/battle.gd" id="1_mqutd"]
+[ext_resource type="Theme" uid="uid://cea86fju6dv2l" path="res://theme/relic_theme.tres" id="2_tiqy5"]
+
+[node name="Battle" type="Node2D"]
+script = ExtResource("1_mqutd")
+
+[node name="Turn" type="Label" parent="."]
+offset_left = 572.0
+offset_top = 44.0
+offset_right = 620.0
+offset_bottom = 67.0
+text = "Ход: 1"
+
+[node name="NewGame" type="Button" parent="."]
+offset_left = 1002.0
+offset_top = 44.0
+offset_right = 1069.0
+offset_bottom = 75.0
+theme = ExtResource("2_tiqy5")
+text = "Заново"
+
+[node name="Battle" type="Button" parent="."]
+offset_left = 1002.0
+offset_top = 519.0
+offset_right = 1069.0
+offset_bottom = 550.0
+theme = ExtResource("2_tiqy5")
+text = "Битва"
+
+[connection signal="battle_started" from="." to="." method="_on_battle_started"]
+[connection signal="pressed" from="Battle" to="." method="_on_battle_pressed"]

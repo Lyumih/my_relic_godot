@@ -1,0 +1,35 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://dmajquacsmmo"]
+
+[ext_resource type="Texture2D" uid="uid://mvto80g1f8ch" path="res://assets/desert_shooter/PNG/Enemies/Tilemap/tilemap.png" id="1_b6i81"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i028k"]
+atlas = ExtResource("1_b6i81")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v0ikq"]
+atlas = ExtResource("1_b6i81")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m2i5r"]
+atlas = ExtResource("1_b6i81")
+region = Rect2(48, 24, 24, 24)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i028k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v0ikq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m2i5r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v0ikq")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
