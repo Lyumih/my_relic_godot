@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=4 uid="uid://d3u4ic8bm27wm"]
+[gd_scene load_steps=12 format=4 uid="uid://d3u4ic8bm27wm"]
 
 [ext_resource type="Script" uid="uid://cx6iy3opmx0t4" path="res://main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bjqdmykm8e62s" path="res://unit/unit.tscn" id="1_ig7tw"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dm3ala712qn1i" path="res://battle/battle.tscn" id="3_h2yge"]
 [ext_resource type="Script" uid="uid://cb0pb52u803lk" path="res://reward/reward.gd" id="4_lquwl"]
 [ext_resource type="SpriteFrames" uid="uid://dmajquacsmmo" path="res://animations/enemy/enemy.tres" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b1e1t20j2duxh" path="res://scenes/compendium/compendium.tscn" id="9_kek77"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kek77"]
 texture = ExtResource("2_5vw27")
@@ -295,6 +296,14 @@ offset_bottom = 93.0
 theme = ExtResource("2_272bh")
 text = "Меню"
 
+[node name="CompemdiumButton" type="Button" parent="."]
+offset_left = 146.0
+offset_top = 62.0
+offset_right = 267.0
+offset_bottom = 101.0
+theme = ExtResource("2_272bh")
+text = "Compendium"
+
 [node name="Battle" parent="." instance=ExtResource("3_h2yge")]
 position = Vector2(0, -1)
 
@@ -318,6 +327,10 @@ unit_animation = ExtResource("6_7mycd")
 item = 3
 rarity = 4
 
+[node name="Compendium" parent="." instance=ExtResource("9_kek77")]
+visible = false
+
+[connection signal="pressed" from="CompemdiumButton" to="." method="_on_compemdium_button_pressed"]
 [connection signal="battle_started" from="Battle" to="Hero" method="_on_battle_battle_started"]
 [connection signal="battle_started" from="Battle" to="Enemy" method="_on_battle_battle_started"]
 [connection signal="enemy_reward_added" from="Battle" to="Enemy" method="_on_battle_enemy_reward_added"]

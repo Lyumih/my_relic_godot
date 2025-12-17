@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="My Relic"
-run/main_scene="uid://b1e1t20j2duxh"
+run/main_scene="uid://d3u4ic8bm27wm"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 

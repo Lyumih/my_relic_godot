@@ -15,3 +15,7 @@ func _ready() -> void:
 		$PrefixList.add_item(str(i) + ': ' + data.get_prefix_text(i))
 	for i in data.rarity.size():
 		$RarityList.add_item(str(i) + ': ' + data.get_rarity_text(i))
+	$Button.connect('pressed', Callable(close))
+
+func close():
+	visible = false
